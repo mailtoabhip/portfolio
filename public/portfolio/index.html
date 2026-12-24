@@ -1007,6 +1007,35 @@ body.story-open{overflow:hidden}
 .or-beforefig{opacity:.95}
 .or-tagline{font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;margin:14px 0 6px;display:block}
 .or-tagline.b{color:#E0393E}
+
+.or-why{margin:-6px 0 0;font:600 12px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--accent,#2B3AFF)}
+.or-day{list-style:none;margin:8px 0 0;padding:0;border-left:2px solid var(--line-strong);display:flex;flex-direction:column;gap:14px}
+.or-day li{position:relative;padding-left:22px;display:grid;grid-template-columns:150px 1fr;gap:12px}
+.or-day li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--fg)}
+.or-day li.bad::before{background:#E0393E}
+.or-day b{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.05em;padding-top:2px}
+.or-day li.bad b{color:#E0393E}
+@media (max-width:760px){.or-day li{grid-template-columns:1fr;gap:2px}}
+.or-pull{margin:22px 0 0;padding:18px 22px;border-left:4px solid #E0393E;background:var(--paper);font-size:clamp(18px,2vw,24px);line-height:1.35}
+.or-bet{margin-top:18px;border:1px solid var(--line-strong);background:var(--paper);padding:16px;display:flex;flex-direction:column;gap:10px}
+.or-bet-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.or-bet-row span{border:1px solid var(--line-strong);padding:12px 8px;text-align:center;font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.05em}
+.or-bet-base{background:var(--fg);color:var(--paper);padding:14px;text-align:center;font-size:14px}
+.or-bet p{margin:0;font-size:14px;opacity:.8}
+@media (max-width:760px){.or-bet-row{grid-template-columns:1fr 1fr}}
+#orion--journey .prose{min-width:0;max-width:100%}
+.or-journey{min-width:0;max-width:100%;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin-top:6px}
+.or-jcard{flex:0 0 min(420px,80vw);scroll-snap-align:start;border:1px solid var(--line-strong);background:var(--paper);text-decoration:none;color:inherit;display:flex;flex-direction:column;gap:4px;padding-bottom:12px}
+.or-jcard img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-bottom:1px solid var(--line)}
+.or-jcard .n{font:600 11px var(--mono);padding:10px 12px 0;opacity:.6}
+.or-jcard b{padding:0 12px;font-size:16px}
+.or-jcard small{padding:0 12px;font-size:13px;opacity:.75}
+.or-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:10px}
+.or-metrics div{background:var(--paper);padding:16px;display:flex;flex-direction:column;gap:6px}
+.or-metrics b{font-size:17px}
+.or-metrics span{font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:#E0393E}
+.or-metrics p{margin:0;font-size:14px;opacity:.8}
+@media (max-width:760px){.or-metrics{grid-template-columns:1fr}}
 .or-2up{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media (max-width:760px){.or-2up{grid-template-columns:1fr}}
 
@@ -1348,48 +1377,64 @@ body.story-open{overflow:hidden}
   <main id="v-orion-detail" class="page" hidden>
     <a class="btn out sm back" href="#projects">← Projects</a>
     <section class="cs-hero">
-      <div class="tags"><span class="tag m">Case study</span><span class="tag">Delhivery · 2026 · B2B freight</span><span class="tag rt">6 min read</span></div>
+      <div class="tags"><span class="tag m">Case study</span><span class="tag">Delhivery · 2026 · B2B freight</span><span class="tag rt">7 min read</span></div>
       <h1 class="disp">Placing a truck without leaving the system</h1>
-      <p class="cs-lede">Orion is the tool Delhivery's Supply team uses to find a truck for every full-truck-load order, from the client's enquiry to the vendor's invoice. In practice, most of the real work happened on personal phones, WhatsApp and Excel. I redesigned Orion end to end so that work could happen in one place, starting from what the team told us, not from the spec.</p>
+      <p class="cs-lede">Every full-truck-load order at Delhivery needs a truck, often within hours. The Supply team was finding them on personal phones, WhatsApp and Excel, while Orion, the tool built for the job, sat half-used. I redesigned Orion end to end so the whole job, from a client's enquiry to the vendor's invoice, happens on one page.</p>
     </section>
     <section class="glance" aria-label="At a glance">
       <div class="glance-head"><span class="eyebrow">At a glance · the 30-second version</span></div>
-      <div class="glance-grid"><div><span class="eyebrow">The problem</span><p>Rates were agreed on calls Orion never saw, bids sat in two vendor lists, and the dashboard showed a year of data instead of what to do now. When a deal went wrong, there was no proof of what happened.</p></div><div><span class="eyebrow">What I did</span><p>Ran sessions with the Supply team and leadership, mapped every complaint to a screen, and redesigned the full flow: Enquiry, Indent, Placement, Trip and Invoice, on web and mobile.</p></div><div><span class="eyebrow">The outcome</span><p>I convinced leadership to turn a dashboard update into an end-to-end redesign. The Supply team responded well to the new flow, and 11 of the 15 problems they raised are solved in the design.</p></div></div>
-      <ul class="glance-meta"><li><span class="eyebrow">Role</span>Product designer, end to end</li><li><span class="eyebrow">Team</span>With product, the Supply team and leadership</li><li><span class="eyebrow">Timeline</span>2026</li><li><span class="eyebrow">Platform</span>Web (1920) and mobile</li></ul>
+      <div class="glance-grid"><div><span class="eyebrow">The problem</span><p>Rates agreed on calls never reached Orion, bids sat in separate lists, and one load lived on several pages. When a deal went wrong, there was no proof.</p></div><div><span class="eyebrow">What I did</span><p>Sat in on the team's working sessions, reframed the brief with leadership, and redesigned the flow from Enquiry to Invoice on one page, web and mobile.</p></div><div><span class="eyebrow">The outcome</span><p>Leadership backed the end-to-end redesign, the Supply team responded well to the new flow, and 11 of the 15 problems they raised are solved in the design.</p></div></div>
+      <ul class="glance-meta"><li><span class="eyebrow">My role</span>Product designer, end to end</li><li><span class="eyebrow">Worked with</span>Product, the Supply team and leadership</li><li><span class="eyebrow">Users</span>Supply team · Enquiry and Placements</li><li><span class="eyebrow">Status</span>Reviewed with leadership · testing next</li></ul>
     </section>
-    <div class="story-launch"><div class="t"><b>Short on time?</b><span>The 2-minute reel version: the problem, the Placements and Enquiry pages, and the outcome.</span></div><a class="btn" href="#orion">▶ Play the reel</a></div>
-    <nav class="jump" aria-label="Sections on this page"><span class="eyebrow">Jump to</span><button type="button" data-goto="orion--story">The story</button><button type="button" data-goto="orion--reframe">The reframe</button><button type="button" data-goto="orion--research">Research</button><button type="button" data-goto="orion--before">Before &amp; after</button><button type="button" data-goto="orion--decisions">Key decisions</button><button type="button" data-goto="orion--onepage">One page</button><button type="button" data-goto="orion--cut">What I left out</button><button type="button" data-goto="orion--impact">Impact</button><button type="button" data-goto="orion--learned">Reflection</button></nav>
+    <div class="story-launch"><div class="t"><b>Short on time?</b><span>The 2-minute reel: the problem, before and after for Placements and Enquiry, and the outcome.</span></div><a class="btn" href="#orion">▶ Play the reel</a></div>
+    <nav class="jump" aria-label="Sections on this page"><span class="eyebrow">Jump to</span><button type="button" data-goto="orion--day">A day in Placements</button><button type="button" data-goto="orion--bet">The bet</button><button type="button" data-goto="orion--research">Research</button><button type="button" data-goto="orion--before">Before &amp; after</button><button type="button" data-goto="orion--journey">The journey</button><button type="button" data-goto="orion--decisions">Decisions</button><button type="button" data-goto="orion--measure">Measuring it</button><button type="button" data-goto="orion--learned">Reflection</button></nav>
     <div class="shotband"><img src="img/orion-requested.jpg" alt="Orion placement detail: one vendor list with bids, call outcomes and an activity history"></div>
-    <div class="kpis" aria-label="Scope summary"><div class="card kpi aloe"><b>11 of 15</b><p>problems raised by the Supply team solved in the design</p></div><div class="card kpi"><b>5 stages</b><p>Enquiry to Invoice in one connected flow, instead of separate pages</p></div><div class="card kpi"><b>1 page</b><p>for every status, instead of a separate page per status</p></div><div class="card kpi"><b>2 → 1</b><p>vendor lists: bot calls, app bids and manual calls in one place</p></div></div>
-    <p class="src">Design scope. The redesign is not live yet; the metrics we defined are under Impact.</p>
 
-    <section class="sec" id="orion--story" data-nav="The story">
-      <span class="eyebrow">The story</span>
-      <div class="prose">
-        <h2 class="disp">The ₹1,000 nobody gave away</h2>
-        <div class="story-block"><p>A client needs a truck by tonight. Someone in the Supply team calls vendors, and one agrees to ₹25,000 on the phone. But the vendor's bid in Orion still says ₹26,000, and the bidding window closed after three hours, so it can't be changed.</p><p>On paper, it now looks like the team gave away ₹1,000. The vendor gets a confirmation at the wrong rate. And because the call was made from a personal phone, there's no record that the deal was ever ₹25,000. The team called this their biggest problem.</p><p>That one story held most of what was wrong with Orion: work happening outside the system, two versions of the truth, and no proof when something broke. My brief was a dashboard update. I treated it as fixing that gap.</p></div>
-      </div>
-    </section>
-
-
-    <section class="sec" id="orion--reframe" data-nav="The reframe">
-      <span class="eyebrow">The reframe</span>
+    <section class="sec" id="orion--results" data-nav="Results">
+      <span class="eyebrow">01 · Results at a glance</span>
       <div class="prose full">
-        <h2 class="disp">The brief was a dashboard. I changed the brief.</h2>
-        <div class="story-block"><p>I was asked to update the placement dashboard. Then, in the very first session, the team told us they don't use it. They open Search Trips, type the client name and work from there.</p><p>So I didn't redesign the dashboard. I took the users' own words to leadership: the session recordings, an issues document organised by Orion stage, and the team's Excel sheets. The point was simple. The money was being lost on calls and in chats that Orion never saw, not on a dashboard nobody opened.</p><p>Leadership agreed. The project became an end-to-end redesign, from enquiry to invoice, built around one detail page for every status instead of a separate page for each.</p></div>
-        <div class="or-flow"><div><b>The ask</b>Update the placement dashboard.</div><div><b>The evidence</b>Session recordings, an issues doc by stage, the team's Excel sheets.</div><div><b>The reframe</b>Bring calls, rates and proof into Orion, end to end.</div><div><b>The result</b>Leadership backed it, and the Supply team responded well to the new flow.</div></div>
+        <h2 class="disp">Less of the job happens off-system.</h2>
+        <div class="kpis" aria-label="Results"><div class="card kpi aloe"><b>11 of 15</b><p>problems raised by the Supply team solved in the design</p></div><div class="card kpi"><b>1 page</b><p>carries a load through every status, instead of a page per status</p></div><div class="card kpi"><b>2 → 1</b><p>vendor lists: bot, app and manual bids in one place</p></div><div class="card kpi"><b>5 stages</b><p>Enquiry, Indent, Placement, Trip and Invoice in one flow</p></div></div>
+        <p class="src">Design scope and review outcome. The redesign isn't live yet; the metrics we'll track are under Measuring it.</p>
       </div>
     </section>
+
+    <section class="sec" id="orion--day" data-nav="A day in Placements">
+      <span class="eyebrow">02 · A day in Placements</span>
+      <div class="prose full">
+        <h2 class="disp">One load, one bad afternoon</h2>
+        <p>This is how a single spot load went, put together from what the Placements team showed us in our sessions.</p>
+        <ol class="or-day">
+          <li><b>Morning</b><span>The client posts the requirement in a WhatsApp group. Someone retypes it into Excel, then into Orion.</span></li>
+          <li><b>Indent opens</b><span>The bot starts calling vendors from its list. One vendor gets called four times and marks Delhivery's number as spam.</span></li>
+          <li><b>Afternoon</b><span>An associate calls a vendor they know from their own phone. They agree ₹25,000. Nothing is recorded.</span></li>
+          <li class="bad"><b>Bid window closes</b><span>Orion still shows the vendor's ₹26,000 bid, and it can't be changed. The confirmation goes out at the wrong rate.</span></li>
+          <li class="bad"><b>Evening</b><span>The vendor backs out. The other bids are wiped, and finding a new truck takes about 3 hours.</span></li>
+          <li class="bad"><b>Next day</b><span>In the failure review, the associate can't prove who they called. On paper, they also overpaid by ₹1,000.</span></li>
+        </ol>
+        <blockquote class="or-pull">Nothing here was a screen problem. The work simply happened outside Orion.</blockquote>
+      </div>
+    </section>
+
     <section class="sec" id="orion--users" data-nav="Who it's for">
-      <span class="eyebrow">Who it's for</span>
+      <span class="eyebrow">03 · Who it's for</span>
       <div class="prose">
         <h2 class="disp">Two teams, one load</h2>
-        <p>Every load passes through two teams with different jobs, so each stage of Orion has to serve the team that owns it.</p><div class="grid2"><div class="card"><span class="eyebrow">Supply team · Enquiry and Indent</span><h3>Wins the order</h3><p>Takes the client's enquiry, often from WhatsApp, prices it, gets the client to confirm, and turns it into an indent. Most of this lived in a 50-column Excel sheet.</p></div><div class="card"><span class="eyebrow">Supply team · Placements</span><h3>Finds the truck</h3><p>Calls vendors, collects bids, allocates a truck and follows it to loading. Spot orders give them only 3 to 6 hours, so speed and focus matter most.</p></div></div>
+        <div class="grid2"><div class="card"><span class="eyebrow">Supply team · Enquiry and Indent</span><h3>Wins the order</h3><p>Takes the client's enquiry, prices it, gets confirmation and turns it into an indent. Most of this lived in a 50-column Excel sheet.</p></div><div class="card"><span class="eyebrow">Supply team · Placements</span><h3>Finds the truck</h3><p>Calls vendors, collects bids, allocates a truck and follows it to loading. Spot orders leave them 3 to 6 hours.</p></div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="orion--bet" data-nav="The bet">
+      <span class="eyebrow">04 · The bet</span>
+      <div class="prose full">
+        <h2 class="disp">Not a dashboard update. The operating layer for Supply.</h2>
+        <div class="story-block"><p>The brief was to update the placement dashboard. In the first session, the team told us they don't use it. They open Search Trips, type the client's name and work from there.</p><p>So I took their own words to leadership: the session recordings, an issues document organised by stage, and their Excel sheets. The money was being lost on calls and in chats Orion never saw. Leadership agreed, and the project became an end-to-end redesign built on one shared layer.</p></div>
+        <div class="or-bet"><div class="or-bet-row"><span>Enquiry</span><span>Indent</span><span>Placement</span><span>Trip</span><span>Invoice</span></div><div class="or-bet-base"><b>One detail page</b> · Vendors &amp; bids · Calls &amp; recordings · Rate history · Activity</div><p>Every stage sits on the same layer, so a load never changes page, and every call, bid and rate change is on record wherever you are.</p></div>
       </div>
     </section>
 
     <section class="sec" id="orion--research" data-nav="Research">
-      <span class="eyebrow">Research</span>
+      <span class="eyebrow">05 · Research</span>
       <div class="prose full">
         <h2 class="disp">What the team said, not what the spec said</h2>
         <p>I worked from recorded sessions with the Placements team walking through their real day, a review of the current dashboard, feedback from the Enquiry team, leadership sessions and the team's own Excel sheets. Then I set one rule for the whole project: every change on a screen had to trace back to something a user said, or to real Orion data.</p>
@@ -1398,10 +1443,8 @@ body.story-open{overflow:hidden}
         <p><strong>The limits, stated up front.</strong> The sessions covered 2 to 3 people from one region, out of 60 to 70 across India. I designed on what was clear and flagged the rest for testing with more of the team before build.</p>
       </div>
     </section>
-
-
     <section class="sec" id="orion--before" data-nav="Before &amp; after">
-      <span class="eyebrow">Before &amp; after</span>
+      <span class="eyebrow">06 · Before &amp; after</span>
       <div class="prose full">
         <h2 class="disp">From four places to one page</h2>
         <p>The biggest change isn't visual. Before, one deal was spread across a phone, WhatsApp, Excel and Orion. After, it lives on one Orion page.</p>
@@ -1415,12 +1458,23 @@ body.story-open{overflow:hidden}
         <span class="or-tagline b">Before · live Orion</span><figure class=""><a href="img/orion-before-dashboard.jpg" target="_blank" rel="noopener"><img src="img/orion-before-dashboard.jpg" alt="Before: the Placement Dashboard, lane counts nobody acted on" loading="lazy"></a><figcaption>Before: the Placement Dashboard, lane counts nobody acted on</figcaption></figure><span class="or-tagline">After · the redesign</span><figure class=""><a href="img/orion-list.jpg" target="_blank" rel="noopener"><img src="img/orion-list.jpg" alt="After: today's counts, SPOT countdowns and one clear action per load" loading="lazy"></a><figcaption>After: today's counts, SPOT countdowns and one clear action per load</figcaption></figure>
       </div>
     </section>
-    <section class="sec" id="orion--decisions" data-nav="Key decisions">
-      <span class="eyebrow">Key decisions</span>
+
+    <section class="sec" id="orion--journey" data-nav="The journey">
+      <span class="eyebrow">07 · The journey</span>
       <div class="prose full">
-        <h2 class="disp">Six decisions that shaped the redesign</h2>
+        <h2 class="disp">From an enquiry to an invoice, on one page.</h2>
+        <p>Ten steps, one load (1885148, Jaipur to Jagaluru). Scroll sideways, and click any screen to see it full size.</p>
+        <div class="or-journey"><a class="or-jcard" href="img/orion-j-create.jpg" target="_blank" rel="noopener"><img src="img/orion-j-create.jpg" alt="Create an enquiry: Captured once, in one form" loading="lazy"><span class="n">01</span><b>Create an enquiry</b><small>Captured once, in one form</small></a><a class="or-jcard" href="img/orion-enquiry.jpg" target="_blank" rel="noopener"><img src="img/orion-enquiry.jpg" alt="Confirm a price: It becomes an indent" loading="lazy"><span class="n">02</span><b>Confirm a price</b><small>It becomes an indent</small></a><a class="or-jcard" href="img/orion-j-indent.jpg" target="_blank" rel="noopener"><img src="img/orion-j-indent.jpg" alt="Indent opens: Bot starts the ranked list" loading="lazy"><span class="n">03</span><b>Indent opens</b><small>Bot starts the ranked list</small></a><a class="or-jcard" href="img/orion-bidding.jpg" target="_blank" rel="noopener"><img src="img/orion-bidding.jpg" alt="Collect bids: Calls, bot tries, remarks" loading="lazy"><span class="n">04</span><b>Collect bids</b><small>Calls, bot tries, remarks</small></a><a class="or-jcard" href="img/orion-requested.jpg" target="_blank" rel="noopener"><img src="img/orion-requested.jpg" alt="Pick a bid: One list, cheapest on top" loading="lazy"><span class="n">05</span><b>Pick a bid</b><small>One list, cheapest on top</small></a><a class="or-jcard" href="img/orion-vendor.jpg" target="_blank" rel="noopener"><img src="img/orion-vendor.jpg" alt="Check the vendor: Agreed rate, with proof" loading="lazy"><span class="n">06</span><b>Check the vendor</b><small>Agreed rate, with proof</small></a><a class="or-jcard" href="img/orion-j-arrival.jpg" target="_blank" rel="noopener"><img src="img/orion-j-arrival.jpg" alt="Truck on the way: Allocation and contacts" loading="lazy"><span class="n">07</span><b>Truck on the way</b><small>Allocation and contacts</small></a><a class="or-jcard" href="img/orion-j-loading.jpg" target="_blank" rel="noopener"><img src="img/orion-j-loading.jpg" alt="Loading and LR: Marked as it happens" loading="lazy"><span class="n">08</span><b>Loading and LR</b><small>Marked as it happens</small></a><a class="or-jcard" href="img/orion-transit.jpg" target="_blank" rel="noopener"><img src="img/orion-transit.jpg" alt="In transit: Exceptions, not tracking noise" loading="lazy"><span class="n">09</span><b>In transit</b><small>Exceptions, not tracking noise</small></a><a class="or-jcard" href="img/orion-j-invoice.jpg" target="_blank" rel="noopener"><img src="img/orion-j-invoice.jpg" alt="Invoiced: Same page, last stage" loading="lazy"><span class="n">10</span><b>Invoiced</b><small>Same page, last stage</small></a></div>
+      </div>
+    </section>
+
+    <section class="sec" id="orion--decisions" data-nav="Key decisions">
+      <span class="eyebrow">08 · Key decisions</span>
+      <div class="prose full">
+        <h2 class="disp">Six decisions that made placing a truck simpler</h2>
         <article class="decision">
           <h3>1. Make the agreed rate the system's rate</h3>
+          <p class="or-why">Why: the team's biggest complaint was looking like they overpaid by ₹1,000.</p>
           <div class="why">
             <div><span class="eyebrow">The issue</span>Rates agreed on calls couldn't be entered once bidding closed, so Orion and the vendor's confirmation showed the wrong price.</div>
             <div><span class="eyebrow">What I did</span>"Update bid" works after the window closes, with the call attached. The bid amount stays pinned in the vendor table and at the bottom of the vendor panel, and every change is logged in a Rate changes history.</div>
@@ -1429,6 +1483,7 @@ body.story-open{overflow:hidden}
           <figure><a href="img/orion-vendor.jpg" target="_blank" rel="noopener"><img src="img/orion-vendor.jpg" alt="Vendor details panel with contact numbers, child vendors, history and a fixed bid bar with Update bid and Allocate" loading="lazy"></a><figcaption>Vendor details: contacts, child vendors and history, with the bid amount and Allocate fixed at the bottom</figcaption></figure>
         </article><article class="decision">
           <h3>2. One vendor list for every way a bid comes in</h3>
+          <p class="or-why">Why: the bot and the person calling were working from two different lists.</p>
           <div class="why">
             <div><span class="eyebrow">The issue</span>Bot calls and manual calls used different vendor lists, and the star rating didn't help anyone choose.</div>
             <div><span class="eyebrow">What I did</span>One list with bids on top, cheapest first, whether they came from the bot, the vendor app or a call. Tabs for All, Bids, Outreached and Recommended. Stars replaced by tags the team actually uses, like Lane Match and Reverse Lane.</div>
@@ -1436,6 +1491,7 @@ body.story-open{overflow:hidden}
           </div>
         </article><article class="decision">
           <h3>3. Bring calls into Orion</h3>
+          <p class="or-why">Why: with numbers masked, calls happened on personal phones and left no proof.</p>
           <div class="why">
             <div><span class="eyebrow">The issue</span>Calls from personal phones left no record, and outcomes like "didn't pick up" had nowhere to go.</div>
             <div><span class="eyebrow">What I did</span>One contact control: pick the number, then Call or WhatsApp. Every call is logged with a remark and a recording. "Gave a rate" opens the bid field; any other remark just saves the outcome. Each row shows progress, like "Called 12 of 19".</div>
@@ -1444,6 +1500,7 @@ body.story-open{overflow:hidden}
           <figure><a href="img/orion-bidding.jpg" target="_blank" rel="noopener"><img src="img/orion-bidding.jpg" alt="Bidding in progress: call progress across vendors, bot tries and remarks in one list" loading="lazy"></a><figcaption>Bidding in progress: call progress, bot tries and remarks for every vendor in one list</figcaption></figure>
         </article><article class="decision">
           <h3>4. Lists that say what to do now</h3>
+          <p class="or-why">Why: a year of counts told nobody which truck to place first.</p>
           <div class="why">
             <div><span class="eyebrow">The issue</span>A year of data told nobody which truck to place first.</div>
             <div><span class="eyebrow">What I did</span>Counts for Trucks to place today, Overdue and Upcoming in the next 2 hours. A SPOT tag and a countdown like "Place in 2h 40m". A red flag when the same truck, by vehicle number, is bid on two indents.</div>
@@ -1452,6 +1509,7 @@ body.story-open{overflow:hidden}
           
         </article><article class="decision">
           <h3>5. Meet the team in their Excel, then move them on</h3>
+          <p class="or-why">Why: a clean new list would have been ignored by people who live in Excel.</p>
           <div class="why">
             <div><span class="eyebrow">The issue</span>The Enquiry team lived in a 50-column Excel sheet. A clean new list would have been ignored on day one.</div>
             <div><span class="eyebrow">What I did</span>We first explored two separate designs. I recommended merging them into one screen with a List / Sheet toggle, like Airtable: the same enquiries in both views, with their exact Excel columns in Sheet. Confirming a price in either view turns the enquiry into an indent and sends it straight to Placement.</div>
@@ -1460,6 +1518,7 @@ body.story-open{overflow:hidden}
           <figure><a href="img/orion-enquiry.jpg" target="_blank" rel="noopener"><img src="img/orion-enquiry.jpg" alt="Enquiry list: confirming a price turns the enquiry into an indent in Placement" loading="lazy"></a><figcaption>Confirm a price and the enquiry becomes an indent, ready in Placement › Bids</figcaption></figure>
         </article><article class="decision">
           <h3>6. Keep placement about placement</h3>
+          <p class="or-why">Why: replacing a vendor took about 3 hours because the other bids were wiped.</p>
           <div class="why">
             <div><span class="eyebrow">The issue</span>When a vendor backed out, bids were wiped, and tracking crowded the placement screens.</div>
             <div><span class="eyebrow">What I did</span>Placement failed keeps every bid and the backed-out vendor's recording, so re-sourcing starts from the next best bid. Placement ends at loading; trips get their own stages for tracking, POD and invoicing.</div>
@@ -1469,10 +1528,8 @@ body.story-open{overflow:hidden}
         </article>
       </div>
     </section>
-
-
     <section class="sec" id="orion--onepage" data-nav="One page">
-      <span class="eyebrow">One page, every status</span>
+      <span class="eyebrow">09 · One page, every status</span>
       <div class="prose full">
         <h2 class="disp">One page, from bidding to delivery</h2>
         <p>Orion had a separate page for each status. I replaced them with one detail page that carries a load through every stage, with a five-step tracker: Enquiry, Indent, Placement, Trip and Invoice. Only the "Now" line and the actions change. The team learns one page, not twelve, and engineering builds one layout.</p>
@@ -1481,16 +1538,15 @@ body.story-open{overflow:hidden}
       </div>
     </section>
     <section class="sec" id="orion--cut" data-nav="What I left out">
-      <span class="eyebrow">What I left out</span>
+      <span class="eyebrow">10 · What I left out</span>
       <div class="prose full">
         <h2 class="disp">Saying no was half the design</h2>
         <p>An operations tool earns trust by being accurate, not by showing more. So I cut anything that had no Orion data behind it and that nobody asked for, even after it was designed.</p>
         <div class="grid3"><div class="card"><span class="eyebrow">Removed</span><h3>Features without data</h3><p>Extra vendor tags, an "On Orion since" field and "checked" markers on indents. They looked useful, but nothing in Orion could fill them.</p></div><div class="card"><span class="eyebrow">Removed</span><h3>An approval flow</h3><p>I had designed approvals for bids above the target rate. The Supply team confirmed the system doesn't allow such bids at all, so the whole flow went.</p></div><div class="card"><span class="eyebrow">Kept on purpose</span><h3>Orion's own words</h3><p>Field names like Requested, Collecting Bids and Bid Amount stayed exactly as they are, so 60 to 70 people don't have to relearn the tool.</p></div></div>
       </div>
     </section>
-
     <section class="sec" id="orion--mobile" data-nav="On the move">
-      <span class="eyebrow">On the move</span>
+      <span class="eyebrow">11 · On the move</span>
       <div class="prose full">
         <h2 class="disp">The same flow on a phone</h2>
         <p>The team places trucks from the field too, so every web screen has a mobile version with the same actions: add a bid, allocate, update the arrival time and mark a truck loaded, all from bottom sheets.</p>
@@ -1499,21 +1555,28 @@ body.story-open{overflow:hidden}
       </div>
     </section>
 
-    <section class="sec" id="orion--impact" data-nav="Impact">
-      <span class="eyebrow">Impact</span>
+    <section class="sec" id="orion--measure" data-nav="Measuring it">
+      <span class="eyebrow">12 · Measuring it</span>
       <div class="prose full">
-        <h2 class="disp">What changed, and how we'll prove it</h2>
-        <p>Two things have already changed. Leadership moved the project from a dashboard update to an end-to-end redesign, and the Supply team responded well to the new flow. The redesign isn't live yet, so with leadership we defined the metrics that will prove it, each with today's baseline. The first three map to the three biggest complaints.</p>
-        <div class="grid3"><div class="card"><span class="eyebrow">Metric 1 · Today: unrecorded</span><h3>Rate disputes</h3><p>Allocations where the final rate differs from the rate agreed on the call, and disputes raised against the team.</p></div><div class="card"><span class="eyebrow">Metric 2 · Today: 0% of manual calls</span><h3>Calls on record</h3><p>Share of vendor calls made through Orion, and share with an outcome logged.</p></div><div class="card"><span class="eyebrow">Metric 3 · Today: ~3 hours</span><h3>Time to re-source</h3><p>From a vendor backing out to a new truck allocated.</p></div><div class="card"><span class="eyebrow">Metric 4 · Today: 3–6 hour window</span><h3>Spot orders on time</h3><p>Share of spot orders placed inside their window, and overdue orders per day.</p></div><div class="card"><span class="eyebrow">Metric 5 · Today: no proof</span><h3>Failures with evidence</h3><p>Placement failures that come with full call evidence for the review.</p></div><div class="card"><span class="eyebrow">Metric 6 · Business</span><h3>Indent to allocation</h3><p>Time from indent to allocation, placement failure rate and the gap to target rate.</p></div></div>
-        <p><strong>How we'll prove it:</strong> 4 weeks of baseline from today's Orion, then a pilot with one cluster, compared after 4 weeks.</p>
+        <h2 class="disp">Every fix is tied to a number the team already feels.</h2>
+        <p>The redesign isn't live yet, so with leadership I defined what will prove it, each with today's baseline. The plan: 4 weeks of baseline from today's Orion, then a pilot with one cluster, compared after 4 weeks.</p>
+        <div class="or-metrics"><div><b>Rate disputes</b><span>Today · not recorded</span><p>Allocations where the final rate differs from the rate agreed on the call.</p></div><div><b>Calls on record</b><span>Today · 0% of manual calls</span><p>Share of vendor calls made and logged through Orion.</p></div><div><b>Time to re-source</b><span>Today · ~3 hours</span><p>From a vendor backing out to a new truck allocated.</p></div><div><b>Spot orders on time</b><span>Today · 3–6 hour window</span><p>Share placed inside their window, and overdue orders per day.</p></div><div><b>Failures with proof</b><span>Today · none for manual calls</span><p>Placement failures that come with full call evidence.</p></div><div><b>Indent to allocation</b><span>Business metric</span><p>Time to allocate, failure rate and gap to target rate.</p></div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="orion--next" data-nav="What the data will decide">
+      <span class="eyebrow">13 · What the data will decide</span>
+      <div class="prose full">
+        <h2 class="disp">Where the pilot stalls becomes the next quarter's work.</h2>
+        <div class="grid3"><div class="card"><span class="eyebrow">If calls stay off-system</span><h3>Fix the calling, not the screen</h3><p>Check whether the in-app calling bridge is reliable enough, and make it faster than dialling from a personal phone.</p></div><div class="card"><span class="eyebrow">If the Sheet view wins</span><h3>Move more work into it</h3><p>If most of the Enquiry team stays in Sheet, bring bulk actions there instead of pushing them to the List.</p></div><div class="card"><span class="eyebrow">Still open</span><h3>The last 4 of 15 problems</h3><p>Search by more than a Transaction ID, return-load trucks as supply, colour tiers for vendors and screenshot proof for rate changes.</p></div></div>
       </div>
     </section>
 
     <section class="sec" id="orion--learned" data-nav="Reflection">
-      <span class="eyebrow">Reflection</span>
+      <span class="eyebrow">14 · Reflection</span>
       <div class="prose">
         <h2 class="disp">What I learned</h2>
-        <p><strong>Follow the work, not the screen.</strong> The team didn't use the dashboard we were asked to update. The real product was the call, the WhatsApp message and the Excel row, and the redesign had to pull those in.</p><p><strong>Adoption beats elegance.</strong> The List / Sheet toggle is less pure than a clean new list, but it's the version people will actually use on day one.</p><p><strong>Cut what you can't back up.</strong> Removing designed features with no data behind them made the whole tool more believable to the people who'll defend it in front of clients.</p><p><strong>Next:</strong> test with more of the Supply team across regions, starting with three tasks: record a rate agreed on a call, place a spot truck, and replace a vendor who backed out.</p>
+        <p><strong>Follow the work, not the screen.</strong> The team didn't use the dashboard we were asked to update. The real product was the call, the WhatsApp message and the Excel row.</p><p><strong>Change the brief with evidence.</strong> Leadership agreed to a bigger project because the case came in the users' own words, not mine.</p><p><strong>Adoption beats elegance.</strong> The List / Sheet toggle is less pure than a clean new list, but it's what people will use on day one.</p><p><strong>Cut what you can't back up.</strong> Removing designed features with no data behind them made the whole tool more believable.</p>
       </div>
     </section>
     <div class="endcta">
